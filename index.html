@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Método Moreira 2.8</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #3b0066, #8e00ff, #ff00c8);
+      background-size: 300% 300%;
+      animation: gradientMove 8s infinite alternate;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Poppins', sans-serif;
+      color: white;
+    }
+
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 100% 50%; }
+    }
+
+    .container {
+      background: rgba(0, 0, 0, 0.5);
+      border: 2px solid #bb00ff;
+      border-radius: 25px;
+      padding: 40px;
+      width: 90%;
+      max-width: 420px;
+      box-shadow: 0 0 20px #ff00f7;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 1.6em;
+      margin-bottom: 20px;
+      text-shadow: 0 0 10px #ff00f7;
+    }
+
+    input {
+      width: 100%;
+      padding: 12px;
+      margin-bottom: 20px;
+      border-radius: 12px;
+      border: none;
+      outline: none;
+      font-size: 1em;
+      text-align: center;
+      color: #fff;
+      background: rgba(255, 255, 255, 0.1);
+      box-shadow: inset 0 0 10px #ff00f7;
+    }
+
+    button {
+      display: block;
+      width: 100%;
+      padding: 14px;
+      margin: 10px 0;
+      border: none;
+      border-radius: 12px;
+      background: linear-gradient(90deg, #ff00c8, #8e00ff);
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      box-shadow: 0 0 10px #ff00f7;
+    }
+
+    button:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 20px #ff00f7;
+    }
+
+    .footer {
+      margin-top: 15px;
+      font-size: 0.8em;
+      opacity: 0.8;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Método Moreira 2.8</h1>
+
+    <input type="text" id="serverLink" placeholder="Pon el link de tu servidor">
+
+    <button id="btnUnirse">Unirse al Servidor</button>
+    <button id="btnMetodo">Activar Método Moreira 2.8</button>
+    <button id="btnLag">Lag Server: OFF</button>
+
+    <div class="footer">SAMMU COL | Proyecto experimental</div>
+  </div>
+
+  <audio id="sound" src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7b87d6d8a7.mp3?filename=click-124467.mp3"></audio>
+
+  <script>
+    const sound = document.getElementById('sound');
+
+    document.getElementById('btnUnirse').addEventListener('click', () => {
+      window.open("https://www.roblox.com/share?code=736bdb04e0e9db469fff2fdccc3067a9&type=Server", "_blank");
+    });
+
+    document.getElementById('btnMetodo').addEventListener('click', () => {
+      sound.play();
+    });
+
+    document.getElementById('btnLag').addEventListener('click', () => {
+      sound.play();
+    });
+  </script>
+</body>
+</html>
